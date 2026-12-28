@@ -1,15 +1,60 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Мой первый сайт</title>
-  <style>
-    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пион — цветочный магазин</title>
+<style>
+  :root { --bg:#eef3ea; --card:#fff; --text:#1f3527; --accent:#a8235c; --soft:#f6c9d8; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14231a; --card:#1d3125; --text:#eef3ea; --accent:#f08bb2; --soft:#5a2740; color-scheme:dark; }
+  }
+  * { box-sizing:border-box; margin:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--text); font:17px/1.6 system-ui,sans-serif; }
+  header, section, footer { max-width:900px; margin:auto; padding:32px 20px; }
+  nav { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  a { color:var(--accent); }
+  h1, h2, .logo { font-family:Georgia,serif; line-height:1.15; }
+  .logo { font-size:28px; }
+  .hero { background:var(--soft); border-radius:200px 200px 16px 16px; padding:80px 24px 40px; margin-top:32px; text-align:center; }
+  h1 { font-size:clamp(34px,7vw,60px); margin-bottom:16px; }
+  .btn { display:inline-block; margin-top:24px; padding:12px 28px; border-radius:30px; background:var(--accent); color:var(--bg); text-decoration:none; }
+  h2 { font-size:32px; margin-bottom:20px; }
+  .list { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+  .item { background:var(--card); padding:24px; border-radius:16px; }
+  .icon { font-size:56px; }
+</style>
 </head>
 <body>
-  <h1>Привет! Это мой сайт</h1>
-  <p>Я учусь работать с GitHub и ИИ.</p>
+<header>
+  <nav>
+    <span class="logo">Пион</span>
+    <span><a href="#bouquets">Букеты</a> &nbsp; <a href="#contacts">Контакты</a></span>
+  </nav>
+  <div class="hero">
+    <h1>Свежие цветы для ваших близких</h1>
+    <p>Собираем букеты в день заказа и доставляем по городу.</p>
+    <a class="btn" href="#contacts">Заказать букет</a>
+  </div>
+</header>
+
+<section id="bouquets">
+  <h2>Наши букеты</h2>
+  <div class="list">
+    <div class="item"><div class="icon">🌹</div><h3>Красные розы</h3><p>15 роз в крафтовой бумаге.</p><p><b>12 000 ₸</b></p></div>
+    <div class="item"><div class="icon">🌷</div><h3>Весенние тюльпаны</h3><p>21 тюльпан разных оттенков.</p><p><b>9 000 ₸</b></p></div>
+    <div class="item"><div class="icon">💐</div><h3>Букет флориста</h3><p>Сезонные цветы на выбор мастера.</p><p><b>10 000 ₸</b></p></div>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Контакты</h2>
+  <p>Телефон: +7 (000) 000-00-00</p>
+  <p>Адрес: ваш город, ваша улица, дом 1</p>
+  <p>Ежедневно с 9:00 до 20:00</p>
+</section>
+
+<footer>© Цветочный магазин «Пион»</footer>
 </body>
 </html>
